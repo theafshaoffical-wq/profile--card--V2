@@ -1,0 +1,99 @@
+body{
+  background color:#0B1849,#321E8C;
+  text-align: center;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  min-height:100vh;
+  margin: 0;
+
+}
+.card{
+    width: 350px;
+    background-color: white;
+    padding:30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0,0.2);
+    text-align: center;
+
+
+}
+.card img{
+  width:120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid #EEF8CD;
+  box-shadow:0 5px 15px rgba(0,0,0.3);
+
+}
+
+.name{
+    font size:32px;
+    color:#0B1849;
+    font-weight:bold;
+    margin bottom:10px;
+
+
+}
+.profession{
+    font-size: 18px;
+    color: #321E8C;
+    font-weight: 600;
+    margin-bottom: 15px;
+
+}
+.description{
+    font-size: 15px;
+    color: #464646;
+    line-height: 1.6;
+    margin-bottom: 20px;
+
+}
+.skills-title{
+
+   color: #0B1849;
+   font size: 24px;
+}
+.skills p{
+ background-color: #321E8C;
+ color:white;
+ padding:8px 15px;
+ border-radius: 20px;
+ display: inline-block;
+ margin: 5px;
+
+}
+.btn{
+    background-color: #321E8C;
+    color:white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    border radius:20px;
+    font-size:16px;
+    cursor:pointer;
+
+}
+.social-links a{
+    color: #321E8C;
+    text-decoration:none;
+    margin:10px;
+    font-size:16px;
+    font-weight:bold;
+
+}
+.social-links a:hover{
+    color:#0B1849;
+}
+.footer{
+    font-size: 14px;
+    color:#666666;
+    margin-top: 20px;
+    text-align:center;
+}
+
+
+
+
+
+ 
